@@ -1,0 +1,1 @@
+{"event_id": "EVT_0e2b48bb5465", "payment_id": "PAY_e9ce24df297a", "order_id": "ORD_d1b53399748e", "customer_id": 918, "product_id": 99, "amount": 61492.62, "payment_method": "debit_card", "payment_status": "failed", "event_timestamp": "2026-12-11T14:51:57.421318+00:00"}

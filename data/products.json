@@ -1,0 +1,602 @@
+[
+    {
+        "product_id": 1,
+        "product_name": "Product_1",
+        "category": "Beauty",
+        "price": 37825.52
+    },
+    {
+        "product_id": 2,
+        "product_name": "Product_2",
+        "category": "Fashion",
+        "price": 40924.51
+    },
+    {
+        "product_id": 3,
+        "product_name": "Product_3",
+        "category": "Home",
+        "price": 19409.07
+    },
+    {
+        "product_id": 4,
+        "product_name": "Product_4",
+        "category": "Home",
+        "price": 23549.97
+    },
+    {
+        "product_id": 5,
+        "product_name": "Product_5",
+        "category": "Electronics",
+        "price": 15191.08
+    },
+    {
+        "product_id": 6,
+        "product_name": "Product_6",
+        "category": "Fashion",
+        "price": 39809.63
+    },
+    {
+        "product_id": 7,
+        "product_name": "Product_7",
+        "category": "Electronics",
+        "price": 15109.17
+    },
+    {
+        "product_id": 8,
+        "product_name": "Product_8",
+        "category": "Fashion",
+        "price": 42100.31
+    },
+    {
+        "product_id": 9,
+        "product_name": "Product_9",
+        "category": "Fashion",
+        "price": 5975.71
+    },
+    {
+        "product_id": 10,
+        "product_name": "Product_10",
+        "category": "Home",
+        "price": 23009.84
+    },
+    {
+        "product_id": 11,
+        "product_name": "Product_11",
+        "category": "Electronics",
+        "price": 47392.63
+    },
+    {
+        "product_id": 12,
+        "product_name": "Product_12",
+        "category": "Beauty",
+        "price": 16676.76
+    },
+    {
+        "product_id": 13,
+        "product_name": "Product_13",
+        "category": "Electronics",
+        "price": 27271.35
+    },
+    {
+        "product_id": 14,
+        "product_name": "Product_14",
+        "category": "Electronics",
+        "price": 41430.18
+    },
+    {
+        "product_id": 15,
+        "product_name": "Product_15",
+        "category": "Electronics",
+        "price": 27599.45
+    },
+    {
+        "product_id": 16,
+        "product_name": "Product_16",
+        "category": "Fashion",
+        "price": 33192.97
+    },
+    {
+        "product_id": 17,
+        "product_name": "Product_17",
+        "category": "Fashion",
+        "price": 44592.38
+    },
+    {
+        "product_id": 18,
+        "product_name": "Product_18",
+        "category": "Beauty",
+        "price": 32067.7
+    },
+    {
+        "product_id": 19,
+        "product_name": "Product_19",
+        "category": "Home",
+        "price": 43704.46
+    },
+    {
+        "product_id": 20,
+        "product_name": "Product_20",
+        "category": "Home",
+        "price": 25103.86
+    },
+    {
+        "product_id": 21,
+        "product_name": "Product_21",
+        "category": "Home",
+        "price": 41445.81
+    },
+    {
+        "product_id": 22,
+        "product_name": "Product_22",
+        "category": "Electronics",
+        "price": 20323.94
+    },
+    {
+        "product_id": 23,
+        "product_name": "Product_23",
+        "category": "Fashion",
+        "price": 30450.68
+    },
+    {
+        "product_id": 24,
+        "product_name": "Product_24",
+        "category": "Home",
+        "price": 11482.64
+    },
+    {
+        "product_id": 25,
+        "product_name": "Product_25",
+        "category": "Electronics",
+        "price": 4834.62
+    },
+    {
+        "product_id": 26,
+        "product_name": "Product_26",
+        "category": "Fashion",
+        "price": 41587.53
+    },
+    {
+        "product_id": 27,
+        "product_name": "Product_27",
+        "category": "Fashion",
+        "price": 16515.35
+    },
+    {
+        "product_id": 28,
+        "product_name": "Product_28",
+        "category": "Home",
+        "price": 46967.87
+    },
+    {
+        "product_id": 29,
+        "product_name": "Product_29",
+        "category": "Fashion",
+        "price": 23038.55
+    },
+    {
+        "product_id": 30,
+        "product_name": "Product_30",
+        "category": "Electronics",
+        "price": 40526.36
+    },
+    {
+        "product_id": 31,
+        "product_name": "Product_31",
+        "category": "Beauty",
+        "price": 6882.15
+    },
+    {
+        "product_id": 32,
+        "product_name": "Product_32",
+        "category": "Fashion",
+        "price": 25087.65
+    },
+    {
+        "product_id": 33,
+        "product_name": "Product_33",
+        "category": "Electronics",
+        "price": 7061.63
+    },
+    {
+        "product_id": 34,
+        "product_name": "Product_34",
+        "category": "Beauty",
+        "price": 15248.52
+    },
+    {
+        "product_id": 35,
+        "product_name": "Product_35",
+        "category": "Beauty",
+        "price": 29412.1
+    },
+    {
+        "product_id": 36,
+        "product_name": "Product_36",
+        "category": "Beauty",
+        "price": 37880.68
+    },
+    {
+        "product_id": 37,
+        "product_name": "Product_37",
+        "category": "Beauty",
+        "price": 24574.66
+    },
+    {
+        "product_id": 38,
+        "product_name": "Product_38",
+        "category": "Beauty",
+        "price": 17360.96
+    },
+    {
+        "product_id": 39,
+        "product_name": "Product_39",
+        "category": "Home",
+        "price": 10327.84
+    },
+    {
+        "product_id": 40,
+        "product_name": "Product_40",
+        "category": "Beauty",
+        "price": 48593.04
+    },
+    {
+        "product_id": 41,
+        "product_name": "Product_41",
+        "category": "Fashion",
+        "price": 31998.41
+    },
+    {
+        "product_id": 42,
+        "product_name": "Product_42",
+        "category": "Home",
+        "price": 20383.28
+    },
+    {
+        "product_id": 43,
+        "product_name": "Product_43",
+        "category": "Electronics",
+        "price": 25390.5
+    },
+    {
+        "product_id": 44,
+        "product_name": "Product_44",
+        "category": "Home",
+        "price": 10892.4
+    },
+    {
+        "product_id": 45,
+        "product_name": "Product_45",
+        "category": "Home",
+        "price": 21837.57
+    },
+    {
+        "product_id": 46,
+        "product_name": "Product_46",
+        "category": "Home",
+        "price": 2600.65
+    },
+    {
+        "product_id": 47,
+        "product_name": "Product_47",
+        "category": "Fashion",
+        "price": 11012.26
+    },
+    {
+        "product_id": 48,
+        "product_name": "Product_48",
+        "category": "Electronics",
+        "price": 16799.74
+    },
+    {
+        "product_id": 49,
+        "product_name": "Product_49",
+        "category": "Electronics",
+        "price": 27610.59
+    },
+    {
+        "product_id": 50,
+        "product_name": "Product_50",
+        "category": "Fashion",
+        "price": 23290.21
+    },
+    {
+        "product_id": 51,
+        "product_name": "Product_51",
+        "category": "Home",
+        "price": 9617.37
+    },
+    {
+        "product_id": 52,
+        "product_name": "Product_52",
+        "category": "Electronics",
+        "price": 34726.43
+    },
+    {
+        "product_id": 53,
+        "product_name": "Product_53",
+        "category": "Home",
+        "price": 40837.29
+    },
+    {
+        "product_id": 54,
+        "product_name": "Product_54",
+        "category": "Fashion",
+        "price": 27421.58
+    },
+    {
+        "product_id": 55,
+        "product_name": "Product_55",
+        "category": "Home",
+        "price": 7247.54
+    },
+    {
+        "product_id": 56,
+        "product_name": "Product_56",
+        "category": "Electronics",
+        "price": 30518.73
+    },
+    {
+        "product_id": 57,
+        "product_name": "Product_57",
+        "category": "Fashion",
+        "price": 31688.16
+    },
+    {
+        "product_id": 58,
+        "product_name": "Product_58",
+        "category": "Beauty",
+        "price": 48734.16
+    },
+    {
+        "product_id": 59,
+        "product_name": "Product_59",
+        "category": "Home",
+        "price": 304.33
+    },
+    {
+        "product_id": 60,
+        "product_name": "Product_60",
+        "category": "Fashion",
+        "price": 49805.34
+    },
+    {
+        "product_id": 61,
+        "product_name": "Product_61",
+        "category": "Fashion",
+        "price": 6133.08
+    },
+    {
+        "product_id": 62,
+        "product_name": "Product_62",
+        "category": "Fashion",
+        "price": 48123.66
+    },
+    {
+        "product_id": 63,
+        "product_name": "Product_63",
+        "category": "Beauty",
+        "price": 31695.79
+    },
+    {
+        "product_id": 64,
+        "product_name": "Product_64",
+        "category": "Home",
+        "price": 33359.36
+    },
+    {
+        "product_id": 65,
+        "product_name": "Product_65",
+        "category": "Home",
+        "price": 31241.69
+    },
+    {
+        "product_id": 66,
+        "product_name": "Product_66",
+        "category": "Beauty",
+        "price": 3061.75
+    },
+    {
+        "product_id": 67,
+        "product_name": "Product_67",
+        "category": "Electronics",
+        "price": 32723.3
+    },
+    {
+        "product_id": 68,
+        "product_name": "Product_68",
+        "category": "Fashion",
+        "price": 8086.81
+    },
+    {
+        "product_id": 69,
+        "product_name": "Product_69",
+        "category": "Fashion",
+        "price": 18845.82
+    },
+    {
+        "product_id": 70,
+        "product_name": "Product_70",
+        "category": "Beauty",
+        "price": 48640.72
+    },
+    {
+        "product_id": 71,
+        "product_name": "Product_71",
+        "category": "Home",
+        "price": 47404.38
+    },
+    {
+        "product_id": 72,
+        "product_name": "Product_72",
+        "category": "Beauty",
+        "price": 43412.07
+    },
+    {
+        "product_id": 73,
+        "product_name": "Product_73",
+        "category": "Fashion",
+        "price": 42098.3
+    },
+    {
+        "product_id": 74,
+        "product_name": "Product_74",
+        "category": "Home",
+        "price": 22024.35
+    },
+    {
+        "product_id": 75,
+        "product_name": "Product_75",
+        "category": "Beauty",
+        "price": 26415.44
+    },
+    {
+        "product_id": 76,
+        "product_name": "Product_76",
+        "category": "Fashion",
+        "price": 751.19
+    },
+    {
+        "product_id": 77,
+        "product_name": "Product_77",
+        "category": "Home",
+        "price": 41449.23
+    },
+    {
+        "product_id": 78,
+        "product_name": "Product_78",
+        "category": "Home",
+        "price": 47990.92
+    },
+    {
+        "product_id": 79,
+        "product_name": "Product_79",
+        "category": "Electronics",
+        "price": 14514.43
+    },
+    {
+        "product_id": 80,
+        "product_name": "Product_80",
+        "category": "Home",
+        "price": 24522.05
+    },
+    {
+        "product_id": 81,
+        "product_name": "Product_81",
+        "category": "Fashion",
+        "price": 32149.46
+    },
+    {
+        "product_id": 82,
+        "product_name": "Product_82",
+        "category": "Beauty",
+        "price": 21149.82
+    },
+    {
+        "product_id": 83,
+        "product_name": "Product_83",
+        "category": "Home",
+        "price": 39790.54
+    },
+    {
+        "product_id": 84,
+        "product_name": "Product_84",
+        "category": "Home",
+        "price": 5029.57
+    },
+    {
+        "product_id": 85,
+        "product_name": "Product_85",
+        "category": "Beauty",
+        "price": 38175.05
+    },
+    {
+        "product_id": 86,
+        "product_name": "Product_86",
+        "category": "Beauty",
+        "price": 10247.56
+    },
+    {
+        "product_id": 87,
+        "product_name": "Product_87",
+        "category": "Electronics",
+        "price": 46454.52
+    },
+    {
+        "product_id": 88,
+        "product_name": "Product_88",
+        "category": "Fashion",
+        "price": 4070.58
+    },
+    {
+        "product_id": 89,
+        "product_name": "Product_89",
+        "category": "Home",
+        "price": 42599.75
+    },
+    {
+        "product_id": 90,
+        "product_name": "Product_90",
+        "category": "Fashion",
+        "price": 27051.24
+    },
+    {
+        "product_id": 91,
+        "product_name": "Product_91",
+        "category": "Home",
+        "price": 11099.34
+    },
+    {
+        "product_id": 92,
+        "product_name": "Product_92",
+        "category": "Fashion",
+        "price": 40288.35
+    },
+    {
+        "product_id": 93,
+        "product_name": "Product_93",
+        "category": "Fashion",
+        "price": 9367.5
+    },
+    {
+        "product_id": 94,
+        "product_name": "Product_94",
+        "category": "Electronics",
+        "price": 48986.77
+    },
+    {
+        "product_id": 95,
+        "product_name": "Product_95",
+        "category": "Fashion",
+        "price": 22684.26
+    },
+    {
+        "product_id": 96,
+        "product_name": "Product_96",
+        "category": "Home",
+        "price": 4785.18
+    },
+    {
+        "product_id": 97,
+        "product_name": "Product_97",
+        "category": "Beauty",
+        "price": 6805.45
+    },
+    {
+        "product_id": 98,
+        "product_name": "Product_98",
+        "category": "Fashion",
+        "price": 14295.81
+    },
+    {
+        "product_id": 99,
+        "product_name": "Product_99",
+        "category": "Home",
+        "price": 30746.31
+    },
+    {
+        "product_id": 100,
+        "product_name": "Product_100",
+        "category": "Electronics",
+        "price": 13001.28
+    }
+]
