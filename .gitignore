@@ -1,0 +1,24 @@
+# Python virtual environments
+venv/
+dbt-venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# Mac files
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
