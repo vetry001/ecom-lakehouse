@@ -1,0 +1,23 @@
+version: 2
+
+sources:
+  - name: silver
+    database: workspace
+    schema: silver
+
+    tables:
+      - name: orders
+        columns:
+          - name: order_id
+            data_tests:
+              - not_null
+              - unique
+          - name: customer_id
+            data_tests:
+              - not_null
+          - name: product_id
+            data_tests:
+              - not_null
+      - name: payments
+      - name: products
+      - name: clickstream
