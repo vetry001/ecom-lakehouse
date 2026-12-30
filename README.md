@@ -4,6 +4,9 @@ A real-time data engineering pipeline that simulates an e-commerce platform, str
 
 ## Architecture
 
+<img width="3588" height="1608" alt="architecture" src="https://github.com/user-attachments/assets/1888384a-f9db-4cb5-a7b8-4d40c1abe741" />
+
+
 ```
 Generators → Kafka → Consumer → data/batches/ (Bronze)
                                       ↓
