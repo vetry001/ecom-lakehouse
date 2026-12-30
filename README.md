@@ -4,13 +4,7 @@ A real-time data engineering pipeline that simulates an e-commerce platform, str
 
 ## Architecture
 
-```
-Generators → Kafka → Consumer → data/batches/ (Bronze)
-                                      ↓
-                               dbt (Silver → Gold)
-                                      ↓
-                               Dashboard (Dash)
-```
+![Architecture Diagram](docs/architecture.png)
 
 | Layer  | Description                                      |
 |--------|--------------------------------------------------|
